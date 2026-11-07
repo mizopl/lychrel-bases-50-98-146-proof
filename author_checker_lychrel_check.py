@@ -401,17 +401,44 @@ def verify_kuitche_audit(audit_obj):
     for row in rows:
         b = row["base"]
         y1 = [1, 0, b - 1, b - 1, b - 2, b - 1, 0, 0, 0]
+        y2_paper = [1, 0, b - 1, b - 1, b - 2, b - 1, 0, 0, 0, 0]
+        y2_corrected = [1, 0, b - 1, b - 1, b - 1, b - 2, b - 1, 0, 0, 0]
+        y3_expected = [1, 0, b - 1, b - 1, b - 1, b - 2, b - 1, 0, 0, 0, 0]
         assert row["y1_digits"] == y1
+        assert row["y2_paper_digits"] == y2_paper
+        assert row["y2_corrected_digits"] == y2_corrected
+        assert row["y3_expected_digits"] == y3_expected
         cur = list(y1)
+        phi3 = None
+        phi6 = None
         for s in range(1, 7):
             cur = rev_add_concrete(cur, b)
             if s == 3:
-                assert cur == row["phi3_y1_digits"]
+                phi3 = list(cur)
+                assert phi3 == row["phi3_y1_digits"]
             if s == 6:
-                assert cur == row["phi6_y1_digits"]
-        if b not in (4, 8):
-            assert not row["template_closure_phi3_y1_eq_y2_paper"]
-            assert not row["template_closure_phi6_y1_eq_y3"]
+                phi6 = list(cur)
+                assert phi6 == row["phi6_y1_digits"]
+        eq_paper = (phi3 == y2_paper)
+        eq_corr = (phi3 == y2_corrected)
+        eq_y3 = (phi6 == y3_expected)
+        assert row["template_closure_phi3_y1_eq_y2_paper"] is eq_paper
+        assert row["template_closure_phi3_y1_eq_y2_corrected"] is eq_corr
+        assert row["template_closure_phi6_y1_eq_y3"] is eq_y3
+        if b == 4:
+            assert not eq_paper and eq_corr and eq_y3
+        elif b not in (4, 8):
+            assert not eq_paper and not eq_corr and not eq_y3
+        pal_step = row.get("y1_reaches_palindrome_at_step")
+        if pal_step is not None:
+            pcur = list(y1)
+            for s in range(1, pal_step + 1):
+                pcur = rev_add_concrete(pcur, b)
+                if s < pal_step:
+                    assert pcur != pcur[::-1]
+                else:
+                    assert pcur == pcur[::-1]
+                    assert pcur == row["y1_palindrome_digits"]
 
 
 def run_negative_and_null_controls(cert50):
