@@ -24,6 +24,36 @@ We also provide the baseline reproduction of David Seal's 1996 construction in b
 
 ---
 
+## In Plain Language
+
+Take a whole number, reverse its digits, and add the two together: for example, in base 10, `56 + 65 = 121`, which reads the same forwards and backwards (a **palindrome**). Almost every number quickly hits a palindrome, except mysterious holdouts like `196` in base 10 that appear to run forever without ever becoming symmetric — called **Lychrel numbers**. In base 10, **nobody has ever proved** that `196` (or any other Lychrel number) truly never forms a palindrome, because carries ripple unpredictably across digits as the number grows.
+
+How can you *prove* an infinite sequence never hits a palindrome without checking forever? By finding a **repeating digit pattern (`template`)** whose left and right outer wings stay slightly out of sync while a middle block of repeating digits grows by one digit every 4 steps — trapping the number in an infinite 4-step loop that can never become symmetric. For 30 years after David Seal's 1996 proof in base `26`, no new non-power-of-two bases had been proved. By surgically designing narrow fixed-width "carry wires" at the seams between digit blocks, we construct and machine-check exact Period-4 Lychrel families in **bases `50`, `98`, and `146`** (both merged into `V3R1T4S` `main` in PRs `#517` and `#723`). **Scope & Limitations First:** Base 10 (`196`) and odd bases beyond `{11, 17}` remain open; our proofs apply specifically to bases `b = 50, 98, 146` (and reproduce `b = 26`).
+
+- **Central File (`Start Here`):** [`verify_lychrel_jis.py`](verify_lychrel_jis.py) (alongside [`author_checker_lychrel_check.py`](author_checker_lychrel_check.py)) — the standalone symbolic carry-transducer verifier that proves exact 4-step template closure for all $m \ge 1$ and checks palindrome-freeness across every intermediate step in seconds.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/we_star_constellation_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/we_star_constellation_light.svg">
+    <img alt="Lychrel bases 50, 98, 146 constellation and central file verify_lychrel_jis.py" src="./assets/we_star_constellation_light.svg" width="560">
+  </picture>
+  <br>
+  <sub><b>Knowledge Constellation &amp; Central File:</b> <code>verify_lychrel_jis.py</code> pinpointed inside the 4,078-node <code>we*</code> research galaxy (<a href="./assets/we_star_constellation_dark.svg">dark</a> · <a href="./assets/we_star_constellation_light.svg">light</a>).</sub>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/we_star_tree_teaser_dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/we_star_tree_teaser_light.svg">
+    <img alt="Lychrel bases 50, 98, 146 reasoning-tree branch close-up" src="./assets/we_star_tree_teaser_light.svg" width="860">
+  </picture>
+  <br>
+  <sub><b>Epistemic Bet-Tree Branch (Excerpt):</b> close-up of our <code>Lychrel</code> carry-transducer branch — showing the clean seam-surgery trajectory from base <code>26</code> dissection to bases <code>50</code>, <code>98</code>, and <code>146</code> (<a href="./assets/we_star_tree_teaser_dark.svg">dark</a> · <a href="./assets/we_star_tree_teaser_light.svg">light</a>).</sub>
+</p>
+
+---
+
 ## Summary of Proven Non-Power-of-Two Lychrel Bases
 
 | Base $b$ | Prime Factorization | Period $p$ | Outer Length $\ell$ | Inner Core $\lvert M_0\rvert, \lvert M_2\rvert$ | Start $\lvert T_1(1)\rvert$ (base-$b$ digits) | Reference / Status |
