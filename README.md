@@ -78,6 +78,12 @@ python3 author_checker_lychrel_check.py
 
 ---
 
+## Related Work
+
+- Y. Kusayama (2026), [doi:10.5281/zenodo.23289048](https://doi.org/10.5281/zenodo.23289048), cites this note (`doi:10.5281/zenodo.23468033`) for bases `50`, `98`, and `146`.
+
+---
+
 ## Inspiration & Acknowledgments
 
 - Directly inspired by **[Pliny (`@elder-plinius`)](https://github.com/elder-plinius)** and the **[`elder-plinius/V3R1T4S`](https://github.com/elder-plinius/V3R1T4S)** open-problems benchmark, which formulated the open-science challenge and the zero-trust *Verify-It-Yourself* architecture.
