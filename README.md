@@ -51,3 +51,26 @@ Both scripts require only the Python 3 standard library. [`verify_lychrel_jis.py
 
 - **Citation:** Y. Kusayama (2026), [doi:10.5281/zenodo.23289048](https://doi.org/10.5281/zenodo.23289048), cites this work (`doi:10.5281/zenodo.23468033`) for bases `50`, `98`, and `146`.
 - **Acknowledgments:** Inspired by **Pliny (`@elder-plinius`)** and the [`elder-plinius/V3R1T4S`](https://github.com/elder-plinius/V3R1T4S) open-problems benchmark (`known-unknowns/mathematics/`). Companion repository: [`mizopl/we-star`](https://github.com/mizopl/we-star).
+
+<table>
+  <tr>
+    <td align="center" width="38%">
+      <a href="./assets/we_star_constellation_dark.svg">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/we_star_constellation_dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/we_star_constellation_light.svg">
+          <img alt="Obsidian vault constellation" src="./assets/we_star_constellation_light.svg" width="200">
+        </picture>
+      </a>
+    </td>
+    <td align="center" width="62%">
+      <a href="./assets/we_star_tree_teaser_dark.svg">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/we_star_tree_teaser_dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/we_star_tree_teaser_light.svg">
+          <img alt="we-star reasoning-tree excerpt" src="./assets/we_star_tree_teaser_light.svg" width="380">
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
