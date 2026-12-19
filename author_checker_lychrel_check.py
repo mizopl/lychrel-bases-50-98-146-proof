@@ -50,18 +50,8 @@ EXPECTED_FILES = {
         14637,
         "918d070676a95905173766663baef89c576b2f22d135cc7eacc7dd691f596736",
     ),
-    "rs_2659802.pdf": (
-        648343,
-        "c5130873a5d82c3577ac52d7a9a1ec94a7dce1017d9ce2dededa13a87f64dac7",
-    ),
-    "dseal_live.htm": (
-        4085,
-        "abd869951209dd65d19b0ea8000f2bc3a3bed28bfeeece9097f258ef1ad95c3c",
-    ),
-    "Lychrel_number.html": (
-        206959,
-        "2e5338385838c5abe91d01fb0fb68ae77ada436ef0ea765a340629d14bd6ab05",
-    ),
+    # Third-party reference snapshots (rs_2659802.pdf, dseal_live.htm, Lychrel_number.html)
+    # are omitted from git redistribution; see README.md for their upstream public URLs.
 }
 
 

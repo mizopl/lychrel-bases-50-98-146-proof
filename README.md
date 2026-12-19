@@ -1,7 +1,7 @@
 # Template-Closure Proofs of Lychrel Numbers in Bases $b = 50$, $b = 98$, and $b = 146$
 
 **Authors:** `mizopl` (Independent Researcher), `Claude` (Anthropic), and `Gemini` (Google DeepMind / Antigravity)  
-**Zenodo Preprint (DOI):** [`https://zenodo.org/records/23468033`](https://zenodo.org/records/23468033) (`10.5281/zenodo.23468033`)  
+**Zenodo Preprint (Concept DOI):** [`10.5281/zenodo.23468032`](https://doi.org/10.5281/zenodo.23468032) (`v1`: [`10.5281/zenodo.23468033`](https://doi.org/10.5281/zenodo.23468033))  
 **Preprint:** [`Lychrel_Preprint_2026.pdf`](Lychrel_Preprint_2026.pdf) · [`Lychrel_Preprint_2026.tex`](Lychrel_Preprint_2026.tex)
 
 ## Result, Plain-Language Idea & Scope
@@ -50,6 +50,7 @@ Both scripts require only the Python 3 standard library. [`verify_lychrel_jis.py
 ## Related Work & Acknowledgments
 
 - **Citation:** Y. Kusayama (2026), [doi:10.5281/zenodo.23289048](https://doi.org/10.5281/zenodo.23289048), cites this work (`doi:10.5281/zenodo.23468033`) for bases `50`, `98`, and `146`.
+- **Third-party literature references (removed from HEAD; see upstream URLs):** David Seal (1996, base-26 construction via [Wayback snapshot of `mathpages.com/home/dseal.htm`](https://web.archive.org/web/20130530003702/http://www.mathpages.com/home/dseal.htm)), J. Kuitché (2023, Research Square `rs-2659802`), and Wikipedia contributors ([Lychrel number](https://en.wikipedia.org/wiki/Lychrel_number), CC BY-SA 4.0).
 - **Acknowledgments:** Inspired by **Pliny (`@elder-plinius`)** and the [`elder-plinius/V3R1T4S`](https://github.com/elder-plinius/V3R1T4S) open-problems benchmark (`known-unknowns/mathematics/`). Companion repository: [`mizopl/we-star`](https://github.com/mizopl/we-star).
 
 <table>

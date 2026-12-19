@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you reference the Lychrel template-closure proofs or verification scripts, you can use the metadata below."
+type: software
+title: "Mechanical Template-Closure Proofs of Lychrel Numbers in Bases b = 50, b = 98, and b = 146 (Code and Certificates)"
+version: "1.0.0"
+date-released: "2026-10-19"
+authors:
+  - family-names: "mizopl"
+    alias: "we*"
+    orcid: "https://orcid.org/0009-0006-0288-4294"
+    affiliation: "Independent Researcher"
+repository-code: "https://github.com/mizopl/lychrel-bases-50-98-146-proof"
+url: "https://github.com/mizopl/lychrel-bases-50-98-146-proof"
+license: MIT
+preferred-citation:
+  type: report
+  title: "Mechanical Template-Closure Proofs of Lychrel Numbers in Bases b = 50, b = 98, and b = 146"
+  authors:
+    - family-names: "mizopl"
+      alias: "we*"
+      orcid: "https://orcid.org/0009-0006-0288-4294"
+      affiliation: "Independent Researcher"
+  year: 2026
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.23468032"
+  url: "https://doi.org/10.5281/zenodo.23468032"
