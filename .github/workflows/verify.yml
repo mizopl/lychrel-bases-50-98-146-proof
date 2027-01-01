@@ -1,0 +1,33 @@
+name: Verify Lychrel Template-Closure Proofs
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install numpy
+        run: python3 -m pip install --disable-pip-version-check numpy
+
+      - name: Verify all 10 Lychrel bases (verify_lychrel_jis.py)
+        run: python3 -B verify_lychrel_jis.py
+
+      - name: Verify integrity, Seal base-26 baseline, and perturbation controls
+        run: python3 -B author_checker_lychrel_check.py

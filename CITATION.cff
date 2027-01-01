@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you reference the Lychrel template-closure proofs or verification scripts, you can use the metadata below."
 type: software
 title: "Mechanical Template-Closure Proofs of Lychrel Numbers in Bases b = 50, b = 98, and b = 146 (Code and Certificates)"
-version: "1.0.0"
-date-released: "2026-10-19"
+version: "1.0.1"
+date-released: "2027-01-01"
 authors:
   - family-names: "mizopl"
     alias: "we*"
